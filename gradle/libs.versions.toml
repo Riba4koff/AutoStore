@@ -1,0 +1,160 @@
+[versions]
+agp = "8.5.2"
+composeVideo = "1.2.0"
+kotlin = "2.0.21"
+coreKtx = "1.13.1"
+junit = "4.13.2"
+junitVersion = "1.2.1"
+espressoCore = "3.6.1"
+lifecycleRuntimeKtx = "2.8.4"
+activityCompose = "1.9.1"
+composeBom = "2024.08.00"
+lifecycle_runtime_compose = "2.7.0"
+compose = "1.6.4"
+media3Session = "1.4.1"
+media3Ui = "1.4.1"
+nav_version = "2.8.0-rc01"
+koin_version = "3.5.0"
+koin_core_version = "3.5.0"
+koin_android_version = "3.5.0"
+koin_android_compose_version = "3.5.0"
+ktor_version = "2.3.3"
+material-icons-core = "1.6.4"
+datastore = "1.0.0"
+kotlinx-serialization = "1.6.3"
+arrow-coroutines = "1.2.0"
+arrow-core = "1.2.0"
+coil-compose = "2.5.0"
+kotlinx-coroutines-android = "1.7.3"
+kotlinx-coroutines-core = "1.7.3"
+material3 = "1.2.0"
+kotlinx-datetime = "0.6.0"
+devtools-ksp = "2.0.0-1.0.23"
+kotlin-plugin-serialization = "2.0.0"
+splash-screen = "1.0.0-beta02"
+system-ui-controller = "0.30.1"
+room = "2.6.1"
+volley = "1.2.1"
+vico = "2.0.0-alpha.19"
+reorderable = "2.1.1"
+epic-calendar = "1.0.8"
+compose-calendar = "1.3.0"
+shimmer = "1.3.2"
+places = "4.1.0"
+firebase = "4.4.2"
+firebase-bom = "33.13.0"
+
+[libraries]
+androidx-media3-session = { module = "androidx.media3:media3-session", version.ref = "media3Session" }
+androidx-splash-screen = { module = "androidx.core:core-splashscreen", version.ref = "splash-screen" }
+
+room_runtime = { group = "androidx.room", name = "room-runtime", version.ref = "room" }  # Room Runtime
+room_ktx = { group = "androidx.room", name = "room-ktx", version.ref = "room" }  # Room KTX
+room_compiler = { group = "androidx.room", name = "room-compiler", version.ref = "room" }  # Room Compiler
+
+compose-video = { module = "io.sanghun:compose-video", version.ref = "composeVideo" }
+media3-ui = { module = "androidx.media3:media3-ui", version.ref = "media3Ui" }
+system-ui-controller = { module = "com.google.accompanist:accompanist-systemuicontroller", version.ref = "system-ui-controller" }
+
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+androidx-lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycleRuntimeKtx" }
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
+androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
+androidx-ui = { group = "androidx.compose.ui", name = "ui" }
+androidx-ui-graphics = { group = "androidx.compose.ui", name = "ui-graphics" }
+androidx-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
+androidx-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+androidx-ui-test-manifest = { group = "androidx.compose.ui", name = "ui-test-manifest" }
+androidx-ui-test-junit4 = { group = "androidx.compose.ui", name = "ui-test-junit4" }
+androidx-material3 = { group = "androidx.compose.material3", name = "material3" }
+
+#viewmodel
+#Viewmodel compose
+lifecycle-viewmodel-compose = { module = "androidx.lifecycle:lifecycle-viewmodel-compose", version = "lifecycle_viewmodel_compose"}
+
+#Lifecycle-runtime
+lifecycle-runtime-compose = { group = "androidx.lifecycle", name = "lifecycle-runtime-compose", version.ref = "lifecycle_runtime_compose" }
+
+compose = { group = "androidx.compose.ui", name = "ui", version.ref = "compose" }
+compose-ui-graphics = { group = "androidx.compose.ui", name = "ui-graphics", version.ref = "compose" }
+compose-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview", version.ref = "compose" }
+compose-material3 = { group = "androidx.compose.material3", name = "material3", version.ref = "material3" }
+compose-ui-test-junit4 = { group = "androidx.compose.ui", name = "ui-test-junit4", version.ref = "compose" }
+compose-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling", version.ref = "compose" }
+compose-ui-test-manifest = { group = "androidx.compose.ui", name = "ui-test-manifest", version.ref = "compose" }
+compose-material = { module = "androidx.compose.material:material", version.ref = "compose" }
+material-icons-extended = { module = "androidx.compose.material:material-icons-extended", version.ref = "compose" }
+
+#Navigation
+compose-navigation = { group = "androidx.navigation", name = "navigation-compose", version.ref = "nav_version" }
+
+#Koin
+koin-core = { group = "io.insert-koin", name = "koin-core", version.ref = "koin_core_version" }
+koin-android = { group = "io.insert-koin", name = "koin-android", version.ref = "koin_android_version" }
+koin-androidx-compose = { group = "io.insert-koin", name = "koin-androidx-compose", version.ref = "koin_android_compose_version" }
+koin-android-compat = { group = "io.insert-koin", name = "koin-android-compat", version.ref = "koin_version" }
+
+#Coil compose
+coil-compose = { group = "io.coil-kt", name = "coil-compose", version.ref = "coil-compose" }
+
+#Arrow
+arrow-core = { group = "io.arrow-kt", name = "arrow-core", version.ref = "arrow-core" }
+arrow-fx-coroutines = { group = "io.arrow-kt", name = "arrow-fx-coroutines", version.ref = "arrow-coroutines" }
+arrow-optics = { group = "io.arrow-kt", name = "arrow-optics", version.ref = "arrow-core" }
+arrow-optics-ksp-plugin = { group = "io.arrow-kt", name = "arrow-optics-ksp-plugin", version.ref = "arrow-core" }
+
+#Ktor
+ktor-client-core = { group = "io.ktor", name = "ktor-client-core", version.ref = "ktor_version" }
+ktor-client-cio = { group = "io.ktor", name = "ktor-client-cio", version.ref = "ktor_version" }
+ktor-client-java = { group = "io.ktor", name = "ktor-client-java", version.ref = "ktor_version" }
+ktor-client-okhttp = { group = "io.ktor", name = "ktor-client-okhttp", version.ref = "ktor_version" }
+ktor-client-android = { group = "io.ktor", name = "ktor-client-android", version.ref = "ktor_version" }
+ktor-client-serialization = { group = "io.ktor", name = "ktor-client-serialization", version.ref = "ktor_version" }
+ktor-client-websockets = { group = "io.ktor", name = "ktor-client-websockets", version.ref = "ktor_version" }
+ktor-client-logging = { group = "io.ktor", name = "ktor-client-logging", version.ref = "ktor_version" }
+ktor-client-auth = { group = "io.ktor", name = "ktor-client-auth", version.ref = "ktor_version" }
+ktor-client-content-negotiation = { group = "io.ktor", name = "ktor-client-content-negotiation", version.ref = "ktor_version" }
+ktor-serialization-kotlinx-json = { group = "io.ktor", name = "ktor-serialization-kotlinx-json", version.ref = "ktor_version" }
+
+#Kotlinx Serialization
+kotlinx-serialization-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-serialization-core", version.ref = "kotlinx-serialization" }
+kotlinx-serialization-json = { group = "org.jetbrains.kotlinx", name = "kotlinx-serialization-json", version.ref = "kotlinx-serialization" }
+
+#Datastore
+datastore-preferences = { group = "androidx.datastore", name = "datastore-preferences", version.ref = "datastore" }
+datastore = { group = "androidx.datastore", name = "datastore", version.ref = "datastore" }
+datastore-core = { group = "androidx.datastore", name = "datastore-core", version.ref = "datastore" }
+
+#Kotlinx Coroutines
+kotlinx-coroutines-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core", version.ref = "kotlinx-coroutines-core" }
+kotlinx-coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "kotlinx-coroutines-android"}
+
+#Material Icons
+material-icons-core = { group = "androidx.compose.material", name = "material-icons-core", version.ref = "material-icons-core" }
+
+#Kotlinx Datetime
+kotlinx-datetime = { module = "org.jetbrains.kotlinx:kotlinx-datetime", version.ref = "kotlinx-datetime" }
+volley = { group = "com.android.volley", name = "volley", version.ref = "volley" }
+
+reorderable = { module = "sh.calvin.reorderable:reorderable", version.ref = "reorderable" }
+
+#epic calendar
+epic-calendar-compose = { module = "io.github.epicarchitect:epic-calendar-compose", version.ref = "epic-calendar"}
+
+#compose-calendar
+compose-calendar = { module = "io.github.boguszpawlowski.composecalendar:composecalendar", version.ref = "compose-calendar" }
+compose-calendar-kotlinxdatetime = { module = "io.github.boguszpawlowski.composecalendar:kotlinx-datetime", version.ref = "compose-calendar" }
+
+#shimmer
+shimmer = { module = "com.valentinilk.shimmer:compose-shimmer", version.ref = "shimmer" }
+places = { group = "com.google.android.libraries.places", name = "places", version.ref = "places" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+jetbrains-kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+ksp_plugin = { id = "com.google.devtools.ksp", version.ref = "devtools-ksp" }
+serialization_plugin = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin-plugin-serialization" }
+compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
