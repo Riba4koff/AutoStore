@@ -49,7 +49,7 @@
 
 ## 📬 Контакты
 
-По вопросам — пишите в [Issues](https://github.com/Riba4koff/автозапчасти/issues),  
+По вопросам — пишите в [Issues](https://github.com/Riba4koff/AutoStore/issues),  
 на почту: [autostore.help@gmail.com](mailto:autostore.help@gmail.com),  
 в ВКонтакте: [vk.com/riba4koff](https://vk.com/riba4koff),  
 или в Telegram: [@Riba4koff](https://t.me/Riba4koff)
